@@ -25,6 +25,7 @@ print("The car on index five is: ",cars[5])
 
 # List Slicing - this is creating a list from an already existing list
 print(cars[4:])
+print(cars[2:])
 
 # Example 2
 print(cars[0:4])

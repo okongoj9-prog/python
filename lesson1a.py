@@ -4,7 +4,7 @@
 This is a comment
 '''
 
-#what is avarialble they are labels which act as container to hold/stop data values:
+#what is a varialble they are labels which act as container to hold/stop data values:
 #  python we use the assingment operater (=) 
 
 message = "Hello, there hope you are doing good"

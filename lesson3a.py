@@ -1,5 +1,5 @@
 # comparision / Relation operators
-# These are operators that used ro compare ?relate different condition and usually evaluate  to
+# These are operators that used to compare ?relate different condition and usually evaluate  to
 # a boolean value (False/True)
 # They are six in total i.e (> < >= <= !=)
 
